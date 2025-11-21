@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kah - Scripting Everything 🖤</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                primary: '#a855f7',
+                secondary: '#7f3fbf',
+                dark: '#050505',
+                card: '#111111'
+            },
+            fontFamily: {
+                display: ['Teko', 'sans-serif'],
+                body: ['Montserrat', 'sans-serif'],
+            }
+        }
+    }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Teko:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body { background-color:#050505; color:white; font-family:'Montserrat',sans-serif; scroll-behavior:smooth; }
+.font-display { font-family:'Teko',sans-serif; }
+.neon-text { text-shadow:0 0 10px rgba(168,85,247,0.6); }
+.card-hover:hover { transform:translateY(-4px); box-shadow:0 0 20px var(--card-color, rgba(255,255,255,0.2)); }
+a { transition: color 0.2s; }
+section { scroll-margin-top:80px; }
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-dark/90 border-b border-purple-700/30">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <h1 class="font-display text-2xl text-primary font-bold">Kah - Scripting Everything 🖤</h1>
+        <div class="flex gap-6">
+            <a href="#about" class="hover:text-secondary">Sobre mim</a>
+            <a href="#projects" class="hover:text-secondary">Projetos</a>
+            <a href="#languages" class="hover:text-secondary">Linguagens próprias</a>
+            <a href="#contact" class="hover:text-secondary">Contato</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="relative h-[70vh] flex items-center justify-center overflow-hidden bg-dark mt-16">
+    <div class="absolute inset-0 z-0 opacity-60">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-dark/50 to-dark"></div>
+    </div>
+    <div class="relative z-10 text-center px-4">
+        <h1 class="font-display text-6xl md:text-7xl font-bold tracking-widest uppercase text-white neon-text mb-4">Kah <span class="text-primary">🖤</span></h1>
+        <p class="font-display text-xl md:text-2xl text-primary tracking-[0.15em] opacity-90">Scripting Everything — com estilo e caos controlado</p>
+    </div>
+</header>
+
+<!-- Sobre Mim -->
+<section id="about" class="py-20 px-6 max-w-5xl mx-auto">
+    <h2 class="font-display text-4xl md:text-5xl text-primary neon-text mb-12 text-center">Sobre Mim 🖤</h2>
+    <div class="flex flex-col md:flex-row gap-12">
+        <div class="flex-1">
+            <h3 class="font-display text-2xl text-white mb-4">Bio</h3>
+            <p class="text-gray-300 mb-4">
+                Sou Kah, programador que gosta de bagunçar com código e deixar tudo mais interessante. Crio scripts, bots, jogos e até linguagens próprias. Minimalista na aparência, mas caótico no poder do código 😏🖤
+            </p>
+            <h3 class="font-display text-2xl text-white mb-4">Meu estilo</h3>
+            <p class="text-gray-300">
+                Minimalista, limpo e funcional. Prefiro cores roxas, efeitos sutis e interface clara. Mas sempre dá pra jogar um pouco de caos e humor 🖤.
+            </p>
+        </div>
+        <div class="flex-1">
+            <h3 class="font-display text-2xl text-white mb-4">Linguagens que eu programo 🖤</h3>
+            <ul class="text-gray-300 space-y-2 list-disc list-inside">
+                <li><strong>Lua / LuaU:</strong> Para Roblox, jogos e scripts rápidos, porque quem não gosta de brincar com servidores?</li>
+                <li><strong>C#:</strong> Unity, jogos robustos e apps — porque estilo importa e performance também 🖤</li>
+                <li><strong>BDS:</strong> Para criar bots do Discord como o <strong>Meguruzin</strong> e automações avançadas. <a href="https://discord.com/oauth2/authorize?client_id=1355744478455140522&scope=bot%20applications.commands&permissions=0" target="_blank" class="text-primary hover:text-secondary font-bold">Adicionar Meguruzin</a></li>
+                <li><strong>HTML / CSS / JS:</strong> Web moderna e interativa, pra mostrar o que sei fora do Roblox</li>
+                <li><strong>Python:</strong> Scripts, automações e IA, porque Python é tipo chocolate do programador 🍫🖤</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Projetos -->
+<section id="projects" class="py-20 px-6 bg-dark/90">
+    <h2 class="font-display text-4xl md:text-5xl text-primary neon-text mb-12 text-center">Projetos 🖤</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">Project Strikers</h3>
+            <p class="text-gray-300">Jogo inspirado em Blue Lock, focado em PvP competitivo e treino de personagens. Prepare-se pra dominar 🖤</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">Operation Lock</h3>
+            <p class="text-gray-300">Projeto multiplayer e estratégico, onde cada decisão conta. Caos controlado, claro 🖤</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">Buy a Block</h3>
+            <p class="text-gray-300">Automação e economia virtual — porque quem não quer dominar o mundo dos blocos? 🖤</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">Forgotten Bombers (Futuro)</h3>
+            <p class="text-gray-300">Universo próprio, cristais místicos e muita ação. Ainda em desenvolvimento, mas prometo que vai ser explosivo 🖤💥</p>
+        </div>
+    </div>
+</section>
+
+<!-- Linguagens Próprias -->
+<section id="languages" class="py-20 px-6 max-w-5xl mx-auto">
+    <h2 class="font-display text-4xl md:text-5xl text-primary neon-text mb-12 text-center">Linguagens Próprias 🖤</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">PythonU</h3>
+            <p class="text-gray-300">Versão evoluída de Python para jogos e scripts, com funções próprias para manipulação de eventos e dados em tempo real.</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">Pluh++</h3>
+            <p class="text-gray-300">Linguagem caótica e poderosa, ideal pra automação, IA e controle avançado de objetos no mundo virtual.</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">C×</h3>
+            <p class="text-gray-300">Manipulação de arrays, efeitos visuais e interatividade extrema. Feita para quem gosta de brincar com o impossível 🖤</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">ASB</h3>
+            <p class="text-gray-300">Framework de scripts focado em Roblox, automações e comandos complexos sem stress.</p>
+        </div>
+        <div class="bg-card border border-purple-700/30 p-6 rounded-xl card-hover">
+            <h3 class="font-display text-2xl text-primary mb-2">HSS</h3>
+            <p class="text-gray-300">Linguagem anti-hack própria, segurança e proteção contra exploits, porque ninguém gosta de trapaceiro 🖤</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contato -->
+<section id="contact" class="py-20 px-6 bg-dark/90 text-center">
+    <h2 class="font-display text-4xl md:text-5xl text-primary neon-text mb-12 text-center">Contato 🖤</h2>
+    <p class="text-gray-300 text-xl mb-4">Discord: <strong class="text-primary">kallebz.</strong></p>
+    <div class="flex justify-center gap-6 mt-8">
+        <a href="https://discord.com/users/kallebz" target="_blank" class="px-6 py-3 bg-primary text-white rounded-lg font-bold hover:bg-secondary transition">Abrir Discord</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-12 border-t border-purple-700/30 bg-black text-center">
+    <p class="text-gray-600 text-sm">© 2025 Kah - Scripting Everything 🖤</p>
+</footer>
+</body>
+</html>
